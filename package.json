@@ -1,0 +1,10 @@
+{
+  "name": "expense-tracker-cli",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A beginner-friendly JavaScript console expense tracker",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}
